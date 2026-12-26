@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+# Personal financial data: never commit
+incoming_receipts/
+processed/
+failed/
+expenses.csv
