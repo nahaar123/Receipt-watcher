@@ -127,3 +127,7 @@ OCR tests are skipped if Tesseract is not installed.
 ## Privacy
 
 `.gitignore` excludes the receipt folders and `expenses.csv`. If you use a different `--base-dir` inside the repository, add it too.
+
+## License
+
+[MIT](LICENSE)
